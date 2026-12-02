@@ -1,0 +1,400 @@
+04:53:16 #84545 run b84545-afc92bc13c5d-r1796179982.3: held: statement mo-71856 is flagged (content/open_review.json on main), no verdict yet
+04:53:16 #101793 run b101793-df7dcfd80558.3: held: statement mo-358583 is flagged (content/open_review.json on main), no verdict yet
+04:53:17 #106264 run b106264-f17d64328677-r1796179926.3: held: statement mo-230490 is flagged (content/open_review.json on main), no verdict yet
+04:53:17 #106131 run b106131-039a20f449b1-r1796175728.3: held: statement mo-149397 is flagged (content/open_review.json on main), no verdict yet
+04:53:18 #111289 run b111289-75760ce19460-r1796175674.3: held (tools/merger_hold.txt), no verdict yet
+04:53:18 #108978 run b108978-06a7df66a12b.3: held: statement mse-1697145 is flagged (content/open_review.json on main), no verdict yet
+04:53:20 #112726 run b112726-43846d60ab7f-r1796183994.3: held: statement mo-349248 is flagged (content/open_review.json on main), no verdict yet
+04:53:20 #112828 run b112828-367847a1b4a1-r1796179979.3: held: statement oeis-a398220 is flagged (content/open_review.json on main), no verdict yet
+04:53:21 #120639 run b120639-b426e67cf465-r1796180027.3: held (tools/merger_hold.txt), no verdict yet
+04:53:21 #122046 run b122046-36106f380597.3: held (tools/merger_hold.txt), no verdict yet
+04:53:21 #122384 run b122384-960e6e40eeda.3: held (tools/merger_hold.txt), no verdict yet
+04:53:21 #122540 run b122540-3b0a90b0b70f.3: held (tools/merger_hold.txt), no verdict yet
+04:53:21 #123741 run b123741-bf1bc0bd6e13.3: held (tools/merger_hold.txt), no verdict yet
+04:53:21 #124115 run b124115-8ba150ef1de8.3: held (tools/merger_hold.txt), no verdict yet
+04:53:21 #114275 run b114275-8db499c66212-r1796175835.3: held: statement mo-293764 is flagged (content/open_review.json on main), no verdict yet
+04:53:22 #114436 run b114436-a2dd789836d1-r1796179989.3: held: statement mo-293764 is flagged (content/open_review.json on main), no verdict yet
+04:53:22 #124365 run b124365-6b2e2e6b74ec.3: held (tools/merger_hold.txt), no verdict yet
+04:53:22 #120730 run b120730-1c2106bedd02-r1796180009.3: held: statement mo-452101 is flagged (content/open_review.json on main), no verdict yet
+04:53:22 #120774 run b120774-b8fe9532d17f-r1796183882.3: held: statement mo-316758 is flagged (content/open_review.json on main), no verdict yet
+04:53:22 #125053 run b125053-20c5c6d12a52.3: held (tools/merger_hold.txt), no verdict yet
+04:53:22 #125189 run b125189-ecda952015b2-r1796183980.3: held (tools/merger_hold.txt), no verdict yet
+04:53:22 #125564 run b125564-8e0094291dcf.3: held (tools/merger_hold.txt), no verdict yet
+04:53:23 #125582 run b125582-7a47d15b43e5.3: held (tools/merger_hold.txt), no verdict yet
+04:53:23 #124349 run b124349-82e3de4c7ce0.3: held: statement mo-431996 is flagged (content/open_review.json on main), no verdict yet
+04:53:23 #124925 run b124925-8e72e2979333.3: held: statement mo-31315 is flagged (content/open_review.json on main), no verdict yet
+04:53:23 #125898 run b125898-b6b9e30a7867.3: held (tools/merger_hold.txt), no verdict yet
+04:53:23 #125901 run b125901-e2ad15d8e0be.3: held (tools/merger_hold.txt), no verdict yet
+04:53:23 #125037 run b125037-78251f68ea82.3: held: statement mo-31315 is flagged (content/open_review.json on main), no verdict yet
+04:53:23 #126621 run b126621-a7f4fe94b4e6.3: held (tools/merger_hold.txt), no verdict yet
+04:53:23 #125184 run b125184-deabf46b36d7-r1796184027.3: held: statement mse-1542692 is flagged (content/open_review.json on main), no verdict yet
+04:53:23 #126935 run b126935-8b3c87408f16-r1796183895.3: held (tools/merger_hold.txt), no verdict yet
+04:53:23 #125311 run b125311-bec39190dfc6.3: held: statement mo-455425 is flagged (content/open_review.json on main), no verdict yet
+04:53:24 #125795 run b125795-021498286087-r1796183885.3: held: statement mo-449289 is flagged (content/open_review.json on main), no verdict yet
+04:53:24 #126917 run b126917-df0d8dd8676e.3: held: statement mo-314219 is flagged (content/open_review.json on main), no verdict yet
+04:53:26 #128649 run 46332888872.1: 1s  Tphases=pr=0 prfallback=0 end=1exit 0 skip: stale
+04:53:26 #128649 run 46374774842.1: 1s  Tphases=pr=0 prfallback=1 end=1exit 0 skip: stale
+04:53:27 #128649 run 46412224312.1: 1s  Tphases=pr=0 prfallback=1 end=1exit 0 skip: stale
+04:53:27 #128649 run 46341124680.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 skip: stale
+04:53:41 #128666 row b128666-5d357d747dea.3: batch verdict of 2026-11-30T10:22:22Z (run 46395799329) cannot be reloaded on this runner, left to the census for a new check
+04:53:41 #128667 row b128667-d58d419ebb77.3: batch verdict of 2026-12-01T18:40:42Z (run 46709929469) cannot be reloaded on this runner, left to the census for a new check
+04:53:43 #128651 run 46332966815.1: 3s  Tphases=pr=0 prfallback=0 end=2exit 0 
+04:53:44 #128660 run 46332954285.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 
+04:53:44 #128660 run 46340933599.1: 3s  Tphases=pr=0 prfallback=1 end=2exit 0 
+04:53:46 #128671 run 46332842295.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 
+04:53:47 #128673 run 46333051694.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 skip: stale
+04:53:48 #128673 run 46340947243.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 skip: stale
+04:53:48 #128673 run 46373113562.1: 3s  Tphases=pr=0 prfallback=1 end=3exit 0 skip: stale
+04:53:50 #128677 run 46333038269.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 
+04:53:50 #128681 run 46333043861.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 
+04:53:51 #128681 run 46340961368.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 
+04:54:12 #128691 row b128691-ffcd144e3b11.3: batch verdict of 2026-12-01T12:09:46Z (run 46636310214) cannot be reloaded on this runner, left to the census for a new check
+04:54:13 #128695 row b128695-7685d39d7ced.3: batch verdict of 2026-12-01T22:12:07Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+04:54:14 #128682 run 46333017148.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 
+04:54:16 #128693 run 46333112374.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 
+04:54:17 #128684 run b128684-fd5264c28cc9.3: 4s  Tphases=pr=0 refs=4 decide=4 lint=4 end=4exit 0 
+04:54:40 #128702 row b128702-8e4585cc60ed.3: batch verdict of 2026-12-01T18:30:35Z (run 46709929469) cannot be reloaded on this runner, left to the census for a new check
+04:55:27 #128702 run 46333092448.1: 1s  Tphases=pr=0 prfallback=0 end=1exit 0 skip: stale
+04:56:12 #128629 run 46332934184.1: 261s group commit: 44 merges fetch=15.612886017s build=2.909424130s push=15.852491503s builder=group slot=45 requests=51 Tphases=pr=0 prquery=0 refs=6 decide=6 lintprep=20 indexed=21 lint=21 orderstart=21 orderclear=21 premerge=21 merged=260 end=260exit 0 merged by git
+04:56:12 #128642 run b128642-79c1d9098f24.3: 200s  Tphases=pr=0 prquery=1 refs=3 decide=4 lintprep=8 indexed=8 lint=8 orderstart=8 orderclear=9 premerge=9 merged=199 end=200exit 0 merged by git
+04:56:12 #128698 run 46333233409.1: 91s  Tphases=pr=0 prquery=1 refs=12 decide=12 lintprep=15 indexed=15 lint=15 orderstart=15 orderclear=15 premerge=15 merged=90 end=91exit 0 merged by git
+04:56:12 #127902 run 46812934588.1: 92s  Tphases=pr=0 prquery=1 refs=4 decide=4 lintprep=9 indexed=9 lint=9 orderstart=9 orderclear=9 premerge=9 merged=91 end=92exit 0 merged by git
+04:56:12 #128643 run 46332938039.1: 199s  Tphases=pr=0 prquery=1 refs=2 decide=3 lintprep=7 indexed=7 lint=7 orderstart=7 orderclear=7 premerge=7 merged=198 end=199exit 0 merged by git
+04:56:13 #128470 run 46812766605.1: 200s  Tphases=pr=0 prquery=1 refs=3 decide=4 lintprep=8 indexed=9 lint=9 orderstart=9 orderclear=9 premerge=9 merged=199 end=200exit 0 merged by git
+04:56:13 #128692 run 46333059941.1: 119s  Tphases=pr=0 prquery=0 refs=10 decide=10 lintprep=12 indexed=12 lint=12 orderstart=12 orderclear=12 premerge=12 merged=117 end=119exit 0 merged by git
+04:56:13 #128645 run 46332904329.1: 200s  Tphases=pr=0 prquery=1 refs=3 decide=3 lintprep=8 indexed=8 lint=8 orderstart=8 orderclear=8 premerge=8 merged=199 end=200exit 0 merged by git
+04:56:13 #128639 run 46333032919.1: 168s  Tphases=pr=0 prquery=1 refs=9 decide=9 lintprep=12 indexed=12 lint=12 orderstart=12 orderclear=12 premerge=12 merged=168 end=168exit 0 merged by git
+04:56:13 #128644 run 46332926510.1: 200s  Tphases=pr=0 prquery=1 refs=4 decide=5 lintprep=8 indexed=9 lint=9 orderstart=9 orderclear=9 premerge=9 merged=199 end=200exit 0 merged by git
+04:56:13 #128646 run 46332959477.1: 200s  Tphases=pr=0 prquery=1 refs=3 decide=4 lintprep=8 indexed=8 lint=9 orderstart=9 orderclear=9 premerge=9 merged=199 end=200exit 0 merged by git
+04:56:14 #128674 run 46332995088.1: 147s  Tphases=pr=0 prquery=1 refs=5 decide=6 lintprep=14 indexed=15 lint=16 orderstart=16 orderunknown=21 premerge=21 merged=146 end=147exit 0 merged by git
+04:56:14 #128675 run 46332855161.1: 146s  Tphases=pr=0 prquery=1 refs=16 decide=16 lintprep=19 indexed=19 lint=19 orderstart=19 orderunknown=20 premerge=20 merged=145 end=146exit 0 merged by git
+04:56:14 #128638 run 46332778191.1: 201s  Tphases=pr=0 prquery=0 refs=2 decide=2 lintprep=6 indexed=7 lint=7 orderstart=7 orderclear=7 premerge=7 merged=198 end=201exit 0 merged by git
+04:56:15 #128657 run 46332992486.1: 154s  Tphases=pr=0 prquery=2 refs=6 decide=7 lintprep=14 indexed=15 lint=16 orderstart=16 orderclear=17 premerge=17 merged=153 end=154exit 0 merged by git
+04:56:15 #128661 run 46332928982.1: 154s  Tphases=pr=0 prquery=1 refs=22 decide=22 lintprep=25 indexed=25 lint=25 orderstart=25 orderclear=25 premerge=25 merged=151 end=152exit 0 merged by git
+04:56:16 #128667 run 46332971609.1: 122s  Tphases=pr=0 prquery=1 refs=4 decide=5 lintprep=9 indexed=9 lint=10 orderstart=10 orderclear=10 premerge=10 merged=121 end=122exit 0 merged by git
+04:56:16 #128688 run 46332887609.1: 122s  Tphases=pr=0 prquery=1 refs=4 decide=4 lintprep=8 indexed=9 lint=9 orderstart=9 orderunknown=10 premerge=10 merged=120 end=122exit 0 merged by git
+04:56:16 #128683 run 46333073177.1: 122s  Tphases=pr=0 prquery=0 refs=9 decide=10 lintprep=14 indexed=14 lint=14 orderstart=14 orderclear=14 premerge=14 merged=120 end=122exit 0 merged by git
+04:56:16 #128684 run 46333002620.1: 122s  Tphases=pr=0 prquery=1 refs=4 decide=4 lintprep=8 indexed=10 lint=10 orderstart=10 orderclear=10 premerge=10 merged=121 end=122exit 0 merged by git
+04:56:16 #128632 run 46332909834.1: 251s  Tphases=pr=0 prquery=0 refs=8 decide=8 lintprep=18 indexed=19 lint=19 orderstart=19 orderclear=19 premerge=19 merged=249 end=251exit 0 merged by git
+04:56:16 #128641 run b128641-071e4d29e86b.3: 203s  Tphases=pr=0 prquery=1 refs=2 decide=2 lintprep=5 indexed=6 lint=6 orderstart=6 orderclear=6 premerge=6 merged=202 end=203exit 0 merged by git
+04:56:16 #128648 run 46332931520.1: 171s  Tphases=pr=0 prquery=1 refs=6 decide=6 lintprep=8 indexed=8 lint=8 orderstart=8 orderunknown=10 premerge=10 merged=170 end=171exit 0 merged by git
+04:56:16 #128243 run 46811636119.1: 264s  Tphases=pr=0 prquery=0 refs=2 decide=2 lintprep=16 indexed=17 lint=17 orderstart=17 orderclear=17 premerge=17 merged=262 end=264exit 0 merged by git
+04:56:17 #128690 run 46333058618.1: 122s  Tphases=pr=0 prquery=1 refs=4 decide=4 lintprep=9 indexed=10 lint=10 orderstart=10 orderclear=10 premerge=10 merged=120 end=122exit 0 merged by git
+04:56:17 #128687 run 46333043433.1: 123s  Tphases=pr=0 prquery=1 refs=5 decide=5 lintprep=10 indexed=10 lint=10 orderstart=10 orderclear=11 premerge=11 merged=121 end=123exit 0 merged by git
+04:56:17 #128696 run 46332935004.1: 121s  Tphases=pr=0 prquery=0 refs=9 decide=9 lintprep=19 indexed=19 lint=19 orderstart=19 orderclear=19 premerge=19 merged=120 end=121exit 0 merged by git
+04:56:17 #128700 run 46332938860.1: 95s  Tphases=pr=0 prquery=0 refs=3 decide=3 lintprep=7 indexed=8 lint=8 orderstart=8 orderunknown=12 premerge=12 merged=93 end=95exit 0 merged by git
+04:56:17 #128686 run 46332881761.1: 123s  Tphases=pr=0 prquery=1 refs=5 decide=5 lintprep=10 indexed=11 lint=11 orderstart=11 orderclear=11 premerge=11 merged=121 end=123exit 0 merged by git
+04:56:17 #128654 run b128654-acd3f143bf4f.3: 157s  Tphases=pr=0 prquery=1 refs=6 decide=7 lintprep=15 indexed=18 lint=18 orderstart=18 orderclear=19 premerge=19 merged=155 end=157exit 0 merged by git
+04:56:18 #128695 run 46332937425.1: 96s  Tphases=pr=0 prquery=1 refs=10 decide=10 lintprep=28 indexed=28 lint=28 orderstart=28 orderclear=29 premerge=29 merged=94 end=96exit 0 merged by git
+04:56:18 #128669 run 46332990606.1: 154s  Tphases=pr=1 prquery=2 refs=10 decide=10 lintprep=17 indexed=18 lint=18 orderstart=18 orderunknown=21 premerge=21 merged=152 end=154exit 0 merged by git
+04:56:18 #128670 run 46333040044.1: 153s  Tphases=pr=0 prquery=1 refs=6 decide=6 lintprep=15 indexed=15 lint=16 orderstart=16 orderunknown=20 premerge=20 merged=151 end=153exit 0 merged by git
+04:56:18 #128668 run 46332842893.1: 155s  Tphases=pr=0 prquery=2 refs=8 decide=9 lintprep=17 indexed=18 lint=18 orderstart=18 orderunknown=22 premerge=22 merged=153 end=155exit 0 merged by git
+04:56:18 #128630 run b128630-0c14dcccab2a.3: 267s  Tphases=pr=0 prquery=1 refs=9 decide=9 lintprep=23 indexed=23 lint=23 orderstart=23 orderclear=23 premerge=23 merged=264 end=267exit 0 merged by git
+04:56:18 #128658 run b128658-79f04e831b1c.3: 159s  Tphases=pr=0 prquery=1 refs=5 decide=6 lintprep=13 indexed=15 lint=15 orderstart=15 orderclear=15 premerge=15 merged=157 end=159exit 0 merged by git
+04:56:18 #102792 run b102792-586a6a2030a1.3: 181s  Tphases=pr=0 prquery=0 refs=7 decide=8 lintprep=11 indexed=12 lint=12 orderstart=12 orderclear=12 premerge=12 merged=177 end=180exit 0 merged by git
+04:56:19 #115786 run 46813059966.1: 66s  Tphases=pr=0 prquery=1 refs=10 decide=10 lintprep=22 indexed=22 lint=22 orderstart=22 orderclear=22 premerge=22 merged=63 end=66exit 0 merged by git
+04:56:19 #128615 run 46813035024.1: 65s  Tphases=pr=0 prquery=0 refs=2 decide=2 lintprep=16 indexed=17 lint=17 orderstart=17 orderclear=17 premerge=17 merged=62 end=65exit 0 merged by git
+04:56:19 #128701 run 46332941355.1: 97s  Tphases=pr=0 prquery=1 refs=9 decide=10 lintprep=29 indexed=29 lint=29 orderstart=29 orderclear=29 premerge=29 merged=94 end=97exit 0 merged by git
+04:56:19 #128662 run b128662-5e89df5326ba.3: 159s  Tphases=pr=1 prquery=2 refs=6 decide=6 lintprep=14 indexed=17 lint=17 orderstart=17 orderunknown=24 premerge=24 merged=155 end=158exit 0 merged by git
+04:56:19 #128652 run 46811674019.1: 158s  Tphases=pr=0 prquery=1 refs=5 decide=8 lintprep=16 indexed=17 lint=18 orderstart=18 orderclear=19 premerge=19 merged=155 end=158exit 0 merged by git
+04:56:19 #128665 run 46332830838.1: 157s  Tphases=pr=0 prquery=1 refs=9 decide=9 lintprep=19 indexed=20 lint=20 orderstart=20 orderunknown=22 premerge=22 merged=153 end=157exit 0 merged by git
+04:56:20 #128653 run 46332944757.1: 160s  Tphases=pr=0 prquery=1 refs=4 decide=8 lintprep=17 indexed=18 lint=19 orderstart=19 orderclear=20 premerge=20 merged=156 end=160exit 0 merged by git
+04:56:24 #128717 row b128717-c1ee0ac4f909.3: batch verdict of 2026-12-01T22:14:50Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+04:56:26 #128649 run 46413156019.1: 166s  Tphases=pr=0 prquery=1 refs=12 decide=12 lintprep=19 indexed=20 lint=20 orderstart=20 orderclear=20 premerge=20 end=165exit 0 already on main
+04:56:26 #128680 run 46332873653.1: 159s  Tphases=pr=0 prquery=1 refs=7 decide=8 lintprep=15 indexed=16 lint=16 orderstart=16 orderunknown=20 premerge=20 end=158exit 0 already on main
+04:56:26 #128664 run 46332829078.1: 164s  Tphases=pr=0 prquery=1 refs=7 decide=7 lintprep=13 indexed=14 lint=15 orderstart=15 orderunknown=22 premerge=22 end=164exit 0 already on main
+04:56:26 #128647 run 46332920481.1: 213s  Tphases=pr=0 prquery=0 refs=2 decide=2 lintprep=6 indexed=7 lint=7 orderstart=7 orderclear=7 premerge=7 end=212exit 0 already on main
+04:56:26 #128673 run 46374772086.1: 161s  Tphases=pr=0 prquery=0 refs=21 decide=21 lintprep=22 indexed=23 lint=23 orderstart=23 orderclear=23 premerge=23 end=160exit 0 already on main
+04:56:27 #128697 run 46333100455.1: 106s  Tphases=pr=0 prquery=1 refs=4 decide=4 lintprep=8 indexed=8 lint=9 orderstart=9 orderclear=9 premerge=9 end=106exit 0 already on main
+04:56:27 #128672 run 46333045713.1: 162s  Tphases=pr=0 prquery=1 refs=5 decide=6 lintprep=13 indexed=15 lint=16 orderstart=16 orderunknown=20 premerge=20 end=162exit 0 already on main
+04:56:28 #128732 row b128732-b936de521a02.3: batch verdict of 2026-11-30T10:50:29Z (run 46395799329) cannot be reloaded on this runner, left to the census for a new check
+04:56:29 #128737 row b128737-67aa974ee915.3: batch verdict of 2026-12-01T21:05:36Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+04:56:32 #128733 run 46333191810.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 
+04:56:39 #128752 run 46333222299.1: 4s  Tphases=pr=0 prfallback=1 end=2exit 0 
+04:56:42 #128722 run 46333116201.1: 15s  Tphases=pr=0 prquery=0 refs=9 end=15exit 0 
+04:56:42 #128722 run 46333116201.1: held: statement mo-331279 is flagged, no verdict yet
+04:59:43 #128706 run 46333161381.1: 244s group commit: 52 merges fetch=15.842574965s build=2.252970877s push=11.203211035s builder=group slot=54 requests=54 Tphases=pr=0 prquery=0 refs=6 decide=7 lintprep=18 indexed=18 lint=18 orderstart=18 orderclear=18 premerge=18 merged=243 end=244exit 0 merged by git
+04:59:43 #128759 run 46333274645.1: 159s  Tphases=pr=0 prquery=1 refs=10 decide=11 lintprep=16 indexed=16 lint=16 orderstart=16 orderunknown=20 premerge=20 merged=158 end=159exit 0 merged by git
+04:59:43 #128764 run 46333252508.1: 158s  Tphases=pr=0 prquery=0 refs=5 decide=6 lintprep=12 indexed=13 lint=13 orderstart=13 orderunknown=18 premerge=19 merged=157 end=158exit 0 merged by git
+04:59:43 #128738 run 46333229223.1: 191s  Tphases=pr=0 prquery=1 refs=8 decide=9 lintprep=17 indexed=19 lint=19 orderstart=19 orderunknown=23 premerge=23 merged=190 end=191exit 0 merged by git
+04:59:43 #128725 run 46333120954.1: 195s  Tphases=pr=0 prquery=1 refs=5 decide=6 lintprep=14 indexed=16 lint=17 orderstart=17 orderunknown=27 premerge=27 merged=194 end=195exit 0 merged by git
+04:59:44 #128757 run 46333215515.1: 160s  Tphases=pr=0 prquery=1 refs=3 decide=3 lintprep=10 indexed=12 lint=12 orderstart=12 orderclear=12 premerge=12 merged=158 end=159exit 0 merged by git
+04:59:44 #128762 run 46333218743.1: 160s  Tphases=pr=0 prquery=1 refs=4 decide=4 lintprep=12 indexed=14 lint=14 orderstart=14 orderunknown=19 premerge=20 merged=158 end=160exit 0 merged by git
+04:59:44 #128723 run b128723-e328acd226af.3: 198s  Tphases=pr=0 prquery=1 refs=8 decide=9 lintprep=19 indexed=21 lint=22 orderstart=22 orderunknown=29 premerge=29 merged=196 end=197exit 0 merged by git
+04:59:44 #128756 run 46333080362.1: 160s  Tphases=pr=0 prquery=0 refs=3 decide=3 lintprep=9 indexed=11 lint=12 orderstart=12 orderclear=12 premerge=12 merged=158 end=160exit 0 merged by git
+04:59:44 #128751 run 46333209835.1: 189s  Tphases=pr=0 prquery=1 refs=5 decide=6 lintprep=15 indexed=16 lint=16 orderstart=16 orderunknown=19 premerge=19 merged=186 end=188exit 0 merged by git
+04:59:44 #128760 run 46333232401.1: 160s  Tphases=pr=0 prquery=1 refs=7 decide=8 lintprep=14 indexed=15 lint=15 orderstart=15 orderunknown=19 premerge=19 merged=158 end=160exit 0 merged by git
+04:59:44 #128744 run 46333180551.1: 191s  Tphases=pr=0 prquery=1 refs=20 decide=20 lintprep=24 indexed=24 lint=24 orderstart=24 orderclear=24 premerge=24 merged=188 end=190exit 0 merged by git
+04:59:44 #128755 run 46333229607.1: 160s  Tphases=pr=0 prquery=1 refs=3 decide=3 lintprep=9 indexed=11 lint=12 orderstart=12 orderclear=12 premerge=12 merged=158 end=160exit 0 merged by git
+04:59:44 #128770 run 46333109738.1: 158s  Tphases=pr=0 prquery=0 refs=4 decide=4 lintprep=10 indexed=12 lint=12 orderstart=12 orderunknown=17 premerge=18 merged=156 end=158exit 0 merged by git
+04:59:44 #128766 run b128766-702f1f0cec47.3: 160s  Tphases=pr=0 prquery=1 refs=18 decide=18 lintprep=21 indexed=21 lint=21 orderstart=21 orderclear=21 premerge=21 merged=158 end=160exit 0 merged by git
+04:59:44 #128702 run 46736674356.1: 257s  Tphases=pr=0 prquery=0 refs=4 decide=4 lintprep=14 indexed=14 lint=15 orderstart=15 orderclear=15 premerge=15 merged=255 end=257exit 0 merged by git
+04:59:45 #128737 run 46333203706.1: 159s  Tphases=pr=0 prquery=0 refs=3 decide=3 lintprep=11 indexed=12 lint=12 orderstart=12 orderunknown=18 premerge=18 merged=156 end=159exit 0 merged by git
+04:59:45 #128726 run 46333200824.1: 198s  Tphases=pr=0 prquery=1 refs=13 decide=15 lintprep=22 indexed=24 lint=24 orderstart=24 orderunknown=27 premerge=27 merged=194 end=197exit 0 merged by git
+04:59:45 #128728 run 46333149476.1: 197s  Tphases=pr=0 prquery=0 refs=5 decide=7 lintprep=17 indexed=18 lint=19 orderstart=19 orderunknown=26 premerge=26 merged=193 end=196exit 0 merged by git
+04:59:45 #128741 run 46333241176.1: 192s  Tphases=pr=0 prquery=1 refs=7 decide=8 lintprep=18 indexed=19 lint=19 orderstart=19 orderunknown=22 premerge=22 merged=189 end=192exit 0 merged by git
+04:59:45 #128712 run 46332969179.1: 200s  Tphases=pr=0 prquery=1 refs=5 decide=6 lintprep=16 indexed=18 lint=18 orderstart=18 orderunknown=30 premerge=30 merged=197 end=200exit 0 merged by git
+04:59:45 #128746 run 46333229720.1: 192s  Tphases=pr=0 prquery=2 refs=10 decide=11 lintprep=17 indexed=19 lint=19 orderstart=19 orderunknown=21 premerge=21 merged=189 end=191exit 0 merged by git
+04:59:45 #128750 run 46333169752.1: 190s  Tphases=pr=0 prquery=2 refs=19 decide=19 lintprep=22 indexed=23 lint=23 orderstart=23 orderclear=23 premerge=23 merged=187 end=190exit 0 merged by git
+04:59:46 #128731 run 46333158638.1: 196s  Tphases=pr=0 prquery=1 refs=6 decide=7 lintprep=18 indexed=20 lint=21 orderstart=21 orderunknown=25 premerge=25 merged=192 end=196exit 0 merged by git
+04:59:46 #128709 run 46332967227.1: 201s  Tphases=pr=0 prquery=0 refs=5 decide=5 lintprep=15 indexed=18 lint=19 orderstart=19 orderunknown=30 premerge=30 merged=198 end=201exit 0 merged by git
+04:59:46 #128727 run b128727-b73148dea646.3: 199s  Tphases=pr=0 prquery=1 refs=14 decide=15 lintprep=23 indexed=24 lint=24 orderstart=24 orderunknown=28 premerge=28 merged=196 end=198exit 0 merged by git
+04:59:46 #128774 run 46333319108.1: 160s  Tphases=pr=0 prquery=1 refs=16 decide=16 lintprep=19 indexed=19 lint=19 orderstart=19 orderclear=19 premerge=19 merged=156 end=160exit 0 merged by git
+04:59:46 #128748 run b128748-2999b5bbc40f.3: 193s  Tphases=pr=0 prquery=1 refs=6 decide=7 lintprep=17 indexed=18 lint=18 orderstart=19 orderunknown=22 premerge=22 merged=190 end=192exit 0 merged by git
+04:59:46 #128730 run 46333179468.1: 197s  Tphases=pr=0 prquery=1 refs=6 decide=7 lintprep=17 indexed=19 lint=19 orderstart=19 orderunknown=26 premerge=26 merged=194 end=197exit 0 merged by git
+04:59:46 #128736 run 46333209517.1: 195s  Tphases=pr=0 prquery=1 refs=7 decide=8 lintprep=18 indexed=18 lint=19 orderstart=19 orderunknown=24 premerge=24 merged=191 end=195exit 0 merged by git
+04:59:46 #128724 run 46333167093.1: 199s  Tphases=pr=0 prquery=1 refs=10 decide=11 lintprep=20 indexed=22 lint=22 orderstart=22 orderunknown=28 premerge=28 merged=196 end=199exit 0 merged by git
+04:59:46 #128705 run 46333152952.1: 247s  Tphases=pr=0 prquery=0 refs=7 decide=7 lintprep=20 indexed=20 lint=20 orderstart=20 orderclear=20 premerge=20 merged=243 end=246exit 0 merged by git
+04:59:46 #128717 run 46332985341.1: 162s  Tphases=pr=0 prquery=1 refs=10 decide=14 lintprep=17 indexed=18 lint=18 orderstart=18 orderunknown=20 premerge=20 merged=158 end=162exit 0 merged by git
+04:59:46 #128739 run 46333212391.1: 194s  Tphases=pr=0 prquery=1 refs=8 decide=9 lintprep=18 indexed=19 lint=20 orderstart=20 orderunknown=23 premerge=23 merged=190 end=194exit 0 merged by git
+04:59:46 #128734 run 46333244546.1: 195s  Tphases=pr=0 prquery=1 refs=18 decide=19 lintprep=23 indexed=23 lint=23 orderstart=23 orderclear=24 premerge=24 merged=191 end=195exit 0 merged by git
+04:59:46 #128740 run 46333225097.1: 193s  Tphases=pr=0 prquery=1 refs=6 decide=7 lintprep=15 indexed=17 lint=17 orderstart=17 orderunknown=22 premerge=22 merged=189 end=193exit 0 merged by git
+04:59:46 #128716 run 46332979655.1: 200s  Tphases=pr=0 prquery=1 refs=5 decide=5 lintprep=15 indexed=18 lint=18 orderstart=18 orderunknown=29 premerge=29 merged=196 end=200exit 0 merged by git
+04:59:46 #128754 run 46333227591.1: 163s  Tphases=pr=0 prquery=0 refs=5 decide=6 lintprep=13 indexed=14 lint=14 orderstart=14 orderclear=14 premerge=14 merged=160 end=162exit 0 merged by git
+04:59:46 #83596 run 46813189273.1: 202s  Tphases=pr=0 prquery=0 refs=4 decide=5 lintprep=14 indexed=16 lint=17 orderstart=17 orderclear=18 premerge=18 merged=199 end=202exit 0 merged by git
+04:59:46 #128707 run 46332962034.1: 202s  Tphases=pr=0 prquery=1 refs=28 decide=29 lintprep=33 indexed=34 lint=34 orderstart=34 orderclear=34 premerge=34 merged=198 end=202exit 0 merged by git
+04:59:46 #128763 run b128763-4d22d0a8ce56.3: 163s  Tphases=pr=0 prquery=0 refs=3 decide=3 lintprep=9 indexed=11 lint=12 orderstart=12 orderunknown=20 premerge=20 merged=160 end=162exit 0 merged by git
+04:59:46 #128768 run 46333300392.1: 162s  Tphases=pr=0 prquery=0 refs=2 decide=2 lintprep=9 indexed=10 lint=10 orderstart=10 orderunknown=18 premerge=18 merged=158 end=161exit 0 merged by git
+04:59:46 #128711 run 46333094617.1: 202s  Tphases=pr=0 prquery=1 refs=9 decide=11 lintprep=21 indexed=23 lint=23 orderstart=23 orderunknown=30 premerge=30 merged=198 end=202exit 0 merged by git
+04:59:47 #128715 run 46332974314.1: 202s  Tphases=pr=0 prquery=1 refs=5 decide=6 lintprep=16 indexed=19 lint=19 orderstart=19 orderunknown=30 premerge=30 merged=198 end=201exit 0 merged by git
+04:59:47 #128729 run 46333200929.1: 198s  Tphases=pr=0 prquery=1 refs=8 decide=9 lintprep=19 indexed=21 lint=21 orderstart=21 orderunknown=26 premerge=26 merged=194 end=198exit 0 merged by git
+04:59:47 #128721 run 46333134160.1: 201s  Tphases=pr=0 prquery=1 refs=5 decide=6 lintprep=13 indexed=16 lint=17 orderstart=17 orderunknown=29 premerge=29 merged=197 end=201exit 0 merged by git
+04:59:47 #128765 run 46783314162.1: 162s  Tphases=pr=0 prquery=1 refs=3 decide=4 lintprep=12 indexed=13 lint=13 orderstart=13 orderunknown=19 premerge=19 merged=158 end=162exit 0 merged by git
+04:59:47 #128710 run 46332965523.1: 202s  Tphases=pr=0 prquery=0 refs=9 decide=10 lintprep=20 indexed=22 lint=23 orderstart=23 orderunknown=30 premerge=30 merged=198 end=202exit 0 merged by git
+04:59:48 #128753 run b128753-98e346d9cc9e.3: 192s  Tphases=pr=0 prquery=1 refs=14 decide=17 lintprep=19 indexed=20 lint=20 orderstart=20 orderclear=20 premerge=20 merged=186 end=192exit 0 merged by git
+04:59:48 #128708 run 46332961583.1: 204s  Tphases=pr=0 prquery=1 refs=8 decide=13 lintprep=22 indexed=28 lint=28 orderstart=28 orderunknown=31 premerge=31 merged=198 end=204exit 0 merged by git
+04:59:48 #128732 run 46333148948.1: 164s  Tphases=pr=0 prquery=1 refs=4 decide=5 lintprep=13 indexed=14 lint=14 orderstart=14 orderunknown=18 premerge=18 merged=159 end=163exit 0 merged by git
+04:59:48 #106610 run 46813107845.1: 204s  Tphases=pr=0 prquery=1 refs=29 decide=31 lintprep=34 indexed=34 lint=34 orderstart=34 orderclear=34 premerge=34 merged=199 end=204exit 0 merged by git
+04:59:54 #79666 run b79666-d54e52042071-r1796175663.3: held: statement mo-141322 is flagged (content/open_review.json on main), no verdict yet
+04:59:55 #111289 run b111289-75760ce19460-r1796175674.3: held (tools/merger_hold.txt), no verdict yet
+04:59:56 #84545 run b84545-afc92bc13c5d-r1796179982.3: held: statement mo-71856 is flagged (content/open_review.json on main), no verdict yet
+04:59:56 #82751 run b82751-609facc3e770-r1796179989.3: held: statement mo-137659 is flagged (content/open_review.json on main), no verdict yet
+04:59:56 #84275 run b84275-a02d7bc50de9-r1796175703.3: held: statement mo-462557 is flagged (content/open_review.json on main), no verdict yet
+04:59:57 #120639 run b120639-b426e67cf465-r1796180027.3: held (tools/merger_hold.txt), no verdict yet
+04:59:57 #84321 run b84321-17e2775902dd-r1796179958.3: held: statement mo-4672 is flagged (content/open_review.json on main), no verdict yet
+04:59:57 #101793 run b101793-df7dcfd80558.3: held: statement mo-358583 is flagged (content/open_review.json on main), no verdict yet
+04:59:57 #106264 run b106264-f17d64328677-r1796179926.3: held: statement mo-230490 is flagged (content/open_review.json on main), no verdict yet
+04:59:58 #106131 run b106131-039a20f449b1-r1796175728.3: held: statement mo-149397 is flagged (content/open_review.json on main), no verdict yet
+04:59:58 #122046 run b122046-36106f380597.3: held (tools/merger_hold.txt), no verdict yet
+04:59:58 #128758 run 46333392213.1: 175s  Tphases=pr=0 prquery=1 refs=19 decide=19 lintprep=22 indexed=22 lint=23 orderstart=23 orderclear=23 premerge=23 end=174exit 0 already on main
+04:59:58 #112828 run b112828-367847a1b4a1-r1796179979.3: held: statement oeis-a398220 is flagged (content/open_review.json on main), no verdict yet
+04:59:58 #122384 run b122384-960e6e40eeda.3: held (tools/merger_hold.txt), no verdict yet
+04:59:58 #114275 run b114275-8db499c66212-r1796175835.3: held: statement mo-293764 is flagged (content/open_review.json on main), no verdict yet
+04:59:59 #108978 run b108978-06a7df66a12b.3: held: statement mse-1697145 is flagged (content/open_review.json on main), no verdict yet
+04:59:59 #112726 run b112726-43846d60ab7f-r1796183994.3: held: statement mo-349248 is flagged (content/open_review.json on main), no verdict yet
+04:59:59 #120730 run b120730-1c2106bedd02-r1796180009.3: held: statement mo-452101 is flagged (content/open_review.json on main), no verdict yet
+04:59:59 #122540 run b122540-3b0a90b0b70f.3: held (tools/merger_hold.txt), no verdict yet
+04:59:59 #128772 run 46333119770.1: 173s  Tphases=pr=0 prquery=0 refs=5 decide=6 lintprep=11 indexed=12 lint=13 orderstart=13 orderunknown=18 premerge=18 end=173exit 0 already on main
+04:59:59 #114436 run b114436-a2dd789836d1-r1796179989.3: held: statement mo-293764 is flagged (content/open_review.json on main), no verdict yet
+04:59:59 #123741 run b123741-bf1bc0bd6e13.3: held (tools/merger_hold.txt), no verdict yet
+04:59:59 #124115 run b124115-8ba150ef1de8.3: held (tools/merger_hold.txt), no verdict yet
+04:59:59 #120774 run b120774-b8fe9532d17f-r1796183882.3: held: statement mo-316758 is flagged (content/open_review.json on main), no verdict yet
+04:59:59 #124365 run b124365-6b2e2e6b74ec.3: held (tools/merger_hold.txt), no verdict yet
+05:00:00 #125053 run b125053-20c5c6d12a52.3: held (tools/merger_hold.txt), no verdict yet
+05:00:00 #124349 run b124349-82e3de4c7ce0.3: held: statement mo-431996 is flagged (content/open_review.json on main), no verdict yet
+05:00:00 #125189 run b125189-ecda952015b2-r1796183980.3: held (tools/merger_hold.txt), no verdict yet
+05:00:00 #124925 run b124925-8e72e2979333.3: held: statement mo-31315 is flagged (content/open_review.json on main), no verdict yet
+05:00:01 #125564 run b125564-8e0094291dcf.3: held (tools/merger_hold.txt), no verdict yet
+05:00:01 #125582 run b125582-7a47d15b43e5.3: held (tools/merger_hold.txt), no verdict yet
+05:00:01 #125037 run b125037-78251f68ea82.3: held: statement mo-31315 is flagged (content/open_review.json on main), no verdict yet
+05:00:01 #125898 run b125898-b6b9e30a7867.3: held (tools/merger_hold.txt), no verdict yet
+05:00:01 #125184 run b125184-deabf46b36d7-r1796184027.3: held: statement mse-1542692 is flagged (content/open_review.json on main), no verdict yet
+05:00:01 #125311 run b125311-bec39190dfc6.3: held: statement mo-455425 is flagged (content/open_review.json on main), no verdict yet
+05:00:01 #125901 run b125901-e2ad15d8e0be.3: held (tools/merger_hold.txt), no verdict yet
+05:00:01 #126621 run b126621-a7f4fe94b4e6.3: held (tools/merger_hold.txt), no verdict yet
+05:00:02 #126935 run b126935-8b3c87408f16-r1796183895.3: held (tools/merger_hold.txt), no verdict yet
+05:00:02 #125795 run b125795-021498286087-r1796183885.3: held: statement mo-449289 is flagged (content/open_review.json on main), no verdict yet
+05:00:02 #126917 run b126917-df0d8dd8676e.3: held: statement mo-314219 is flagged (content/open_review.json on main), no verdict yet
+05:00:11 #177182 run 46813458724.1: 17s  Tphases=pr=0 refs=16 decide=16 lint=16 end=17exit 0 
+05:00:21 #128781 run 46333323347.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 skip: stale
+05:00:21 #128803 row b128803-6311c1eb018b.3: batch verdict of 2026-12-01T16:03:37Z (run 46681476106) cannot be reloaded on this runner, left to the census for a new check
+05:00:21 #128804 row b128804-3c3418c3c2de.3: batch verdict of 2026-12-01T21:08:17Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+05:00:29 #128809 run 46333204006.1: 3s  Tphases=pr=0 prfallback=1 end=3exit 0 
+05:00:33 #128824 row b128824-52bfd134f104.3: batch verdict of 2026-12-01T21:09:50Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+05:00:51 #128829 run 46333248957.1: 6s  Tphases=pr=0 prfallback=2 end=4exit 0 
+05:00:54 #128831 run 46333253708.1: 6s  Tphases=pr=1 prfallback=3 end=6exit 0 
+05:00:54 #128822 run b128822-eb95b1199a73.3: 22s  Tphases=pr=0 refs=17 decide=18 lint=19 end=21exit 0 
+05:01:21 #128838 row b128838-f66ab6231e4c.3: batch verdict of 2026-12-01T18:42:44Z (run 46709929469) cannot be reloaded on this runner, left to the census for a new check
+05:01:23 #128843 run 46333291021.1: 1s  Tphases=pr=0 prfallback=0 end=1exit 0 
+05:03:45 #128826 run 46333452222.1: 185s  Tphases=pr=1 prquery=3 refs=13 decide=15 lintprep=22 indexed=23 lint=24 orderstart=24 orderclear=24 premerge=24 merged=183 end=185exit 0 merged by git
+05:03:45 #76209 run 46813336690.1: 231s group commit: 49 merges fetch=30.665999831s build=12.011004698s push=19.196136431s builder=index slot=5 requests=54 Tphases=pr=1 prquery=1 refs=12 decide=12 lintprep=16 indexed=17 lint=17 orderstart=17 orderunknown=17 premerge=17 merged=229 end=231exit 0 merged by git
+05:03:45 #128840 run 46333288857.1: 142s  Tphases=pr=0 prquery=0 refs=2 decide=2 lintprep=5 indexed=6 lint=6 orderstart=6 orderunknown=13 premerge=13 merged=140 end=142exit 0 merged by git
+05:03:45 #128803 run 46333193133.1: 142s  Tphases=pr=0 prquery=0 refs=2 decide=2 lintprep=5 indexed=5 lint=5 orderstart=5 orderunknown=13 premerge=13 merged=140 end=142exit 0 merged by git
+05:03:45 #128800 run 46333318342.1: 202s  Tphases=pr=0 prquery=1 refs=6 decide=9 lintprep=19 indexed=21 lint=23 orderstart=23 orderclear=24 premerge=24 merged=200 end=202exit 0 merged by git
+05:03:45 #128796 run 46333179323.1: 203s  Tphases=pr=0 prquery=1 refs=8 decide=9 lintprep=21 indexed=23 lint=24 orderstart=24 orderclear=25 premerge=25 merged=202 end=203exit 0 merged by git
+05:03:45 #128798 run 46333184276.1: 203s  Tphases=pr=0 prquery=1 refs=11 decide=13 lintprep=26 indexed=28 lint=30 orderstart=30 orderclear=30 premerge=31 merged=201 end=203exit 0 merged by git
+05:03:45 #128830 run 46333256228.1: 180s  Tphases=pr=0 prquery=3 refs=11 decide=12 lintprep=19 indexed=19 lint=20 orderstart=20 orderclear=20 premerge=20 merged=177 end=179exit 0 merged by git
+05:03:46 #128779 run 46333289702.1: 208s  Tphases=pr=0 prquery=0 refs=8 decide=9 lintprep=20 indexed=23 lint=23 orderstart=23 orderunknown=26 premerge=27 merged=205 end=207exit 0 merged by git
+05:03:46 #128784 run 46333160741.1: 206s  Tphases=pr=0 prquery=1 refs=8 decide=8 lintprep=19 indexed=23 lint=25 orderstart=25 orderclear=26 premerge=26 merged=204 end=206exit 0 merged by git
+05:03:46 #128805 run 46333323540.1: 202s  Tphases=pr=1 prquery=2 refs=8 decide=9 lintprep=25 indexed=28 lint=28 orderstart=28 orderclear=29 premerge=29 merged=200 end=202exit 0 merged by git
+05:03:46 #128778 run 46333145416.1: 208s  Tphases=pr=0 prquery=1 refs=6 decide=7 lintprep=18 indexed=18 lint=20 orderstart=20 orderunknown=26 premerge=27 merged=205 end=207exit 0 merged by git
+05:03:46 #128776 run b128776-aab0e130c000.3: 209s  Tphases=pr=0 prquery=1 refs=23 decide=23 lintprep=58 indexed=58 lint=58 orderstart=58 orderclear=58 premerge=58 merged=207 end=208exit 0 merged by git
+05:03:46 #128781 run 46736224573.1: 207s  Tphases=pr=0 prquery=1 refs=6 decide=8 lintprep=21 indexed=22 lint=24 orderstart=25 orderunknown=27 premerge=27 merged=205 end=207exit 0 merged by git
+05:03:46 #128820 run 46333433339.1: 194s  Tphases=pr=0 prquery=2 refs=10 decide=13 lintprep=24 indexed=26 lint=27 orderstart=27 orderclear=27 premerge=28 merged=192 end=194exit 0 merged by git
+05:03:46 #128824 run 46333237986.1: 143s  Tphases=pr=0 prquery=1 refs=3 decide=3 lintprep=6 indexed=6 lint=6 orderstart=6 orderunknown=13 premerge=13 merged=141 end=143exit 0 merged by git
+05:03:46 #128836 run 46333273565.1: 143s  Tphases=pr=0 prquery=0 refs=8 decide=8 lintprep=21 indexed=21 lint=21 orderstart=21 orderclear=21 premerge=21 merged=140 end=143exit 0 merged by git
+05:03:46 #128842 run 46333288992.1: 143s  Tphases=pr=0 prquery=0 refs=4 decide=4 lintprep=7 indexed=7 lint=7 orderstart=7 orderunknown=13 premerge=13 merged=141 end=143exit 0 merged by git
+05:03:47 #128790 run 46333302474.1: 206s  Tphases=pr=0 prquery=1 refs=8 decide=9 lintprep=19 indexed=21 lint=22 orderstart=22 orderunknown=23 premerge=24 merged=202 end=204exit 0 merged by git
+05:03:47 #128783 run 46333273357.1: 208s  Tphases=pr=0 prquery=1 refs=7 decide=8 lintprep=19 indexed=22 lint=24 orderstart=24 orderunknown=26 premerge=27 merged=205 end=208exit 0 merged by git
+05:03:47 #128827 run 46333415773.1: 186s  Tphases=pr=1 prquery=4 refs=12 decide=13 lintprep=20 indexed=21 lint=22 orderstart=22 orderclear=22 premerge=22 merged=183 end=186exit 0 merged by git
+05:03:47 #128786 run 46333321850.1: 207s  Tphases=pr=0 prquery=2 refs=10 decide=11 lintprep=27 indexed=30 lint=31 orderstart=31 orderclear=32 premerge=32 merged=204 end=207exit 0 merged by git
+05:03:47 #128812 run 46333203162.1: 201s  Tphases=pr=0 prquery=1 refs=13 decide=14 lintprep=28 indexed=30 lint=31 orderstart=31 orderclear=31 premerge=31 merged=197 end=200exit 0 merged by git
+05:03:47 #128825 run 46333242080.1: 189s  Tphases=pr=0 prquery=2 refs=14 decide=15 lintprep=23 indexed=24 lint=24 orderstart=24 orderclear=24 premerge=25 merged=185 end=188exit 0 merged by git
+05:03:47 #128788 run 46333171027.1: 206s  Tphases=pr=0 prquery=1 refs=8 decide=9 lintprep=22 indexed=26 lint=27 orderstart=27 orderclear=28 premerge=28 merged=204 end=206exit 0 merged by git
+05:03:47 #128838 run 46333277064.1: 143s  Tphases=pr=0 prquery=1 refs=4 decide=4 lintprep=6 indexed=6 lint=6 orderstart=6 orderunknown=13 premerge=14 merged=140 end=142exit 0 merged by git
+05:03:47 #128845 run 46333293293.1: 144s  Tphases=pr=0 prquery=1 refs=2 decide=3 lintprep=5 indexed=6 lint=6 orderstart=6 orderunknown=15 premerge=16 merged=141 end=144exit 0 merged by git
+05:03:47 #128849 run 46333457471.1: 141s  Tphases=pr=0 prquery=1 refs=3 decide=3 lintprep=5 indexed=5 lint=5 orderstart=5 orderunknown=11 premerge=12 merged=138 end=140exit 0 merged by git
+05:03:48 #128837 run 46333271819.1: 145s  Tphases=pr=0 prquery=0 refs=13 decide=13 lintprep=25 indexed=25 lint=26 orderstart=26 orderclear=26 premerge=26 merged=142 end=145exit 0 merged by git
+05:03:48 #128785 run 46333321373.1: 208s  Tphases=pr=0 prquery=1 refs=12 decide=13 lintprep=32 indexed=35 lint=36 orderstart=36 orderclear=36 premerge=36 merged=205 end=208exit 0 merged by git
+05:03:48 #128799 run 46333324862.1: 205s  Tphases=pr=0 prquery=1 refs=12 decide=13 lintprep=27 indexed=28 lint=29 orderstart=29 orderclear=30 premerge=31 merged=202 end=205exit 0 merged by git
+05:03:48 #128828 run 46333371524.1: 187s  Tphases=pr=0 prquery=3 refs=15 decide=18 lintprep=24 indexed=24 lint=24 orderstart=24 orderclear=24 premerge=24 merged=183 end=186exit 0 merged by git
+05:03:48 #128777 run 46333280477.1: 210s  Tphases=pr=0 prquery=1 refs=24 decide=27 lintprep=57 indexed=57 lint=57 orderstart=57 orderclear=57 premerge=57 merged=208 end=210exit 0 merged by git
+05:03:48 #128814 run 46333210043.1: 201s  Tphases=pr=0 prquery=2 refs=10 decide=12 lintprep=26 indexed=28 lint=29 orderstart=29 orderclear=29 premerge=29 merged=198 end=201exit 0 merged by git
+05:03:48 #128782 run 46333309733.1: 209s  Tphases=pr=0 prquery=1 refs=8 decide=9 lintprep=21 indexed=26 lint=27 orderstart=27 orderclear=28 premerge=28 merged=207 end=209exit 0 merged by git
+05:03:48 #128844 run 46333292288.1: 146s  Tphases=pr=0 prquery=1 refs=15 decide=15 lintprep=39 indexed=39 lint=39 orderstart=39 orderclear=40 premerge=40 merged=142 end=146exit 0 merged by git
+05:03:48 #128489 run 46813530127.1: 224s  Tphases=pr=0 prquery=0 refs=6 decide=7 lintprep=10 indexed=10 lint=11 orderstart=11 orderclear=11 premerge=11 merged=219 end=224exit 0 merged by git
+05:03:49 #128816 run 46333368381.1: 199s  Tphases=pr=0 prquery=3 refs=13 decide=14 lintprep=28 indexed=31 lint=31 orderstart=31 orderclear=32 premerge=32 merged=195 end=199exit 0 merged by git
+05:03:49 #128813 run 46795269625.1: 202s  Tphases=pr=0 prquery=2 refs=14 decide=23 lintprep=31 indexed=33 lint=34 orderstart=34 orderclear=34 premerge=34 merged=198 end=202exit 0 merged by git
+05:03:49 #128833 run b128833-0e27146b7a66.3: 184s  Tphases=pr=0 prquery=3 refs=21 decide=22 lintprep=24 indexed=25 lint=25 orderstart=25 orderclear=25 premerge=25 merged=178 end=183exit 0 merged by git
+05:03:49 #128807 run 46333194802.1: 205s  Tphases=pr=0 prquery=1 refs=9 decide=10 lintprep=24 indexed=27 lint=28 orderstart=28 orderclear=28 premerge=29 merged=198 end=203exit 0 merged by git
+05:03:49 #128801 run 46333353250.1: 207s  Tphases=pr=0 prquery=2 refs=6 decide=7 lintprep=24 indexed=26 lint=27 orderstart=27 orderclear=29 premerge=29 merged=201 end=207exit 0 merged by git
+05:03:50 #128775 run 46333290202.1: 226s  Tphases=pr=0 prquery=1 refs=9 decide=9 lintprep=11 indexed=11 lint=12 orderstart=12 orderclear=12 premerge=12 merged=220 end=226exit 0 merged by git
+05:03:50 #128787 run b128787-4b8f0d19d6d1.3: 210s  Tphases=pr=0 prquery=0 refs=5 decide=11 lintprep=26 indexed=30 lint=31 orderstart=31 orderclear=32 premerge=32 merged=203 end=210exit 0 merged by git
+05:03:50 #128806 run 46333366402.1: 205s  Tphases=pr=0 prquery=2 refs=17 decide=19 lintprep=31 indexed=32 lint=33 orderstart=33 orderclear=33 premerge=33 merged=199 end=205exit 0 merged by git
+05:03:50 #128819 run b128819-e78284968305.3: 201s  Tphases=pr=0 prquery=2 refs=19 decide=21 lintprep=30 indexed=32 lint=32 orderstart=32 orderclear=33 premerge=33 merged=194 end=200exit 0 merged by git
+05:03:50 #128823 run 46333240180.1: 195s  Tphases=pr=0 prquery=3 refs=14 decide=19 lintprep=27 indexed=28 lint=28 orderstart=28 orderclear=29 premerge=29 merged=188 end=195exit 0 merged by git
+05:03:50 #128797 run 46333302417.1: 209s  Tphases=pr=0 prquery=1 refs=10 decide=17 lintprep=30 indexed=33 lint=33 orderstart=34 orderclear=34 premerge=34 merged=203 end=209exit 0 merged by git
+05:03:50 #128834 run 46333268001.1: 180s  Tphases=pr=1 prquery=3 refs=16 decide=17 lintprep=20 indexed=21 lint=21 orderstart=21 orderclear=21 premerge=21 merged=174 end=180exit 0 merged by git
+05:03:54 #82751 run b82751-609facc3e770-r1796179989.3: held: statement mo-137659 is flagged (content/open_review.json on main), no verdict yet
+05:03:54 #79666 run b79666-d54e52042071-r1796175663.3: held: statement mo-141322 is flagged (content/open_review.json on main), no verdict yet
+05:03:54 #84275 run b84275-a02d7bc50de9-r1796175703.3: held: statement mo-462557 is flagged (content/open_review.json on main), no verdict yet
+05:03:55 #84321 run b84321-17e2775902dd-r1796179958.3: held: statement mo-4672 is flagged (content/open_review.json on main), no verdict yet
+05:03:55 #84545 run b84545-afc92bc13c5d-r1796179982.3: held: statement mo-71856 is flagged (content/open_review.json on main), no verdict yet
+05:03:56 #126489 run 46796594843.1: held: statement oeis-a327035 is flagged (content/open_review.json on main), no verdict yet
+05:03:56 #111289 run b111289-75760ce19460-r1796175674.3: held (tools/merger_hold.txt), no verdict yet
+05:03:56 #85490 run 46796302807.1: held: statement mse-4781908 is flagged (content/open_review.json on main), no verdict yet
+05:03:56 #101793 run b101793-df7dcfd80558.3: held: statement mo-358583 is flagged (content/open_review.json on main), no verdict yet
+05:03:57 #87363 run 46796387380.1: held: statement mo-336103 is flagged (content/open_review.json on main), no verdict yet
+05:03:57 #87373 run 46796428811.1: held: statement mse-104012 is flagged (content/open_review.json on main), no verdict yet
+05:03:57 #106131 run b106131-039a20f449b1-r1796175728.3: held: statement mo-149397 is flagged (content/open_review.json on main), no verdict yet
+05:03:57 #87269 run 46796468399.1: held: statement mo-2897 is flagged (content/open_review.json on main), no verdict yet
+05:03:57 #120639 run b120639-b426e67cf465-r1796180027.3: held (tools/merger_hold.txt), no verdict yet
+05:03:58 #106264 run b106264-f17d64328677-r1796179926.3: held: statement mo-230490 is flagged (content/open_review.json on main), no verdict yet
+05:03:58 #88004 run 46796330950.1: held: statement mo-467195 is flagged (content/open_review.json on main), no verdict yet
+05:03:58 #87413 run 46794907941.1: held: statement mse-100293 is flagged (content/open_review.json on main), no verdict yet
+05:03:58 #112726 run b112726-43846d60ab7f-r1796183994.3: held: statement mo-349248 is flagged (content/open_review.json on main), no verdict yet
+05:03:58 #108978 run b108978-06a7df66a12b.3: held: statement mse-1697145 is flagged (content/open_review.json on main), no verdict yet
+05:03:58 #122046 run b122046-36106f380597.3: held (tools/merger_hold.txt), no verdict yet
+05:03:59 #122384 run b122384-960e6e40eeda.3: held (tools/merger_hold.txt), no verdict yet
+05:03:59 #112828 run b112828-367847a1b4a1-r1796179979.3: held: statement oeis-a398220 is flagged (content/open_review.json on main), no verdict yet
+05:03:59 #114275 run b114275-8db499c66212-r1796175835.3: held: statement mo-293764 is flagged (content/open_review.json on main), no verdict yet
+05:03:59 #122540 run b122540-3b0a90b0b70f.3: held (tools/merger_hold.txt), no verdict yet
+05:03:59 #114436 run b114436-a2dd789836d1-r1796179989.3: held: statement mo-293764 is flagged (content/open_review.json on main), no verdict yet
+05:03:59 #123741 run b123741-bf1bc0bd6e13.3: held (tools/merger_hold.txt), no verdict yet
+05:04:00 #124115 run b124115-8ba150ef1de8.3: held (tools/merger_hold.txt), no verdict yet
+05:04:00 #128804 run 46333194776.1: 217s  Tphases=pr=0 prquery=3 refs=8 decide=9 lintprep=23 indexed=27 lint=28 orderstart=28 orderclear=29 premerge=29 end=217exit 0 already on main
+05:04:00 #120730 run b120730-1c2106bedd02-r1796180009.3: held: statement mo-452101 is flagged (content/open_review.json on main), no verdict yet
+05:04:00 #124365 run b124365-6b2e2e6b74ec.3: held (tools/merger_hold.txt), no verdict yet
+05:04:00 #128802 run 46333186526.1: 218s  Tphases=pr=0 prquery=2 refs=9 decide=10 lintprep=27 indexed=30 lint=30 orderstart=30 orderclear=30 premerge=31 end=218exit 0 already on main
+05:04:00 #120774 run b120774-b8fe9532d17f-r1796183882.3: held: statement mo-316758 is flagged (content/open_review.json on main), no verdict yet
+05:04:00 #128822 run 46333431102.1: 207s  Tphases=pr=0 prquery=2 refs=18 decide=20 lintprep=26 indexed=27 lint=28 orderstart=28 orderclear=28 premerge=28 end=206exit 0 already on main
+05:04:00 #120359 run 46795865366.1: held: statement mo-498565 is flagged (content/open_review.json on main), no verdict yet
+05:04:00 #128818 run 46333411233.1: 211s  Tphases=pr=0 prquery=2 refs=10 decide=12 lintprep=27 indexed=28 lint=29 orderstart=29 orderclear=30 premerge=30 end=211exit 0 
+05:04:01 #125053 run b125053-20c5c6d12a52.3: held (tools/merger_hold.txt), no verdict yet
+05:04:01 #124349 run b124349-82e3de4c7ce0.3: held: statement mo-431996 is flagged (content/open_review.json on main), no verdict yet
+05:04:01 #128815 run 46333215686.1: 214s  Tphases=pr=0 prquery=3 refs=16 decide=17 lintprep=29 indexed=31 lint=32 orderstart=32 orderclear=32 premerge=32 end=214exit 0 already on main
+05:04:01 #125189 run b125189-ecda952015b2-r1796183980.3: held (tools/merger_hold.txt), no verdict yet
+05:04:01 #124925 run b124925-8e72e2979333.3: held: statement mo-31315 is flagged (content/open_review.json on main), no verdict yet
+05:04:02 #125564 run b125564-8e0094291dcf.3: held (tools/merger_hold.txt), no verdict yet
+05:04:02 #125582 run b125582-7a47d15b43e5.3: held (tools/merger_hold.txt), no verdict yet
+05:04:02 #125184 run b125184-deabf46b36d7-r1796184027.3: held: statement mse-1542692 is flagged (content/open_review.json on main), no verdict yet
+05:04:02 #125037 run b125037-78251f68ea82.3: held: statement mo-31315 is flagged (content/open_review.json on main), no verdict yet
+05:04:02 #125898 run b125898-b6b9e30a7867.3: held (tools/merger_hold.txt), no verdict yet
+05:04:02 #125901 run b125901-e2ad15d8e0be.3: held (tools/merger_hold.txt), no verdict yet
+05:04:02 #126621 run b126621-a7f4fe94b4e6.3: held (tools/merger_hold.txt), no verdict yet
+05:04:02 #125311 run b125311-bec39190dfc6.3: held: statement mo-455425 is flagged (content/open_review.json on main), no verdict yet
+05:04:03 #125795 run b125795-021498286087-r1796183885.3: held: statement mo-449289 is flagged (content/open_review.json on main), no verdict yet
+05:04:03 #126917 run b126917-df0d8dd8676e.3: held: statement mo-314219 is flagged (content/open_review.json on main), no verdict yet
+05:04:04 #179428 run 46813012972.1: 10s  Tphases=pr=0 refs=9 decide=9 lint=9 end=10exit 0 
+05:04:12 #126935 run b126935-8b3c87408f16-r1796183895.3: held (tools/merger_hold.txt), no verdict yet
+05:04:12 #128850 row b128850-3f25a91fe805.3: batch verdict of 2026-12-01T21:11:17Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+05:04:15 #128859 run 46333477450.1: 1s  Tphases=pr=0 prfallback=0 end=1exit 0 
+05:04:15 #128864 run 46333508794.1: 1s  Tphases=pr=0 prfallback=1 end=1exit 0 skip: stale
+05:04:27 #125898 run 46800799499.1: held (tools/merger_hold.txt), no verdict yet
+05:04:29 #128870 run 46337756681.1: 1s  Tphases=pr=0 prfallback=0 end=1exit 0 
+05:04:32 #128870 run 46333519014.1: 3s  Tphases=pr=0 prfallback=0 end=3exit 0 
+05:04:40 #128886 run 46333537934.1: 2s  Tphases=pr=0 prfallback=0 end=2exit 0 
+05:04:41 #128910 row b128910-901df4f6ed81.3: batch verdict of 2026-12-01T18:42:18Z (run 46709929469) cannot be reloaded on this runner, left to the census for a new check
+05:04:44 #128919 row b128919-b6af0f073c82.3: batch verdict of 2026-12-01T18:42:35Z (run 46709929469) cannot be reloaded on this runner, left to the census for a new check
+05:04:45 #128902 run 46333461798.1: 3s  Tphases=pr=0 prfallback=1 end=3exit 0 
+05:04:47 #128911 run 46333486149.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 
+05:04:48 #128915 run 46333689374.1: 3s  Tphases=pr=0 prfallback=1 end=3exit 0 
+05:04:51 #128921 run 46333505618.1: 3s  Tphases=pr=0 prfallback=1 end=2exit 0 
+05:07:41 #128853 run 46333459598.1: 206s group commit: 44 merges fetch=21.468216833s build=12.009940295s push=22.541752490s builder=index slot=8 requests=54 Tphases=pr=0 prquery=1 refs=2 decide=3 lintprep=6 indexed=6 lint=6 orderstart=6 orderclear=6 premerge=6 merged=205 end=206exit 0 merged by git
+05:07:41 #128890 run 46333613002.1: 182s  Tphases=pr=0 prquery=1 refs=31 decide=32 lintprep=36 indexed=36 lint=36 orderstart=36 orderclear=36 premerge=36 merged=180 end=182exit 0 merged by git
+05:07:41 #128901 run 46333456095.1: 179s  Tphases=pr=0 prquery=1 refs=6 decide=8 lintprep=24 indexed=26 lint=26 orderstart=26 orderunknown=34 premerge=34 merged=176 end=177exit 0 merged by git
+05:07:41 #128883 run 46333408489.1: 182s  Tphases=pr=0 prquery=1 refs=19 decide=19 lintprep=29 indexed=29 lint=30 orderstart=30 orderclear=31 premerge=31 merged=180 end=182exit 0 merged by git
+05:07:41 #128906 run 46333467211.1: 178s  Tphases=pr=0 prquery=1 refs=18 decide=20 lintprep=28 indexed=29 lint=29 orderstart=29 orderunknown=34 premerge=34 merged=176 end=177exit 0 merged by git
+05:07:41 #128850 run 46333485530.1: 192s  Tphases=pr=0 prquery=0 refs=2 decide=2 lintprep=16 indexed=17 lint=18 orderstart=18 orderunknown=23 premerge=23 merged=190 end=192exit 0 merged by git
+05:07:41 #128908 run 46333642823.1: 177s  Tphases=pr=0 prquery=1 refs=9 decide=10 lintprep=17 indexed=19 lint=20 orderstart=20 orderunknown=32 premerge=32 merged=175 end=177exit 0 merged by git
+05:07:41 #128900 run 46333457817.1: 179s  Tphases=pr=0 prquery=1 refs=23 decide=25 lintprep=30 indexed=31 lint=31 orderstart=31 orderunknown=35 premerge=35 merged=177 end=179exit 0 merged by git
+05:07:41 #128852 run 46333490166.1: 207s  Tphases=pr=0 prquery=1 refs=5 decide=6 lintprep=9 indexed=10 lint=10 orderstart=10 orderclear=10 premerge=10 merged=205 end=207exit 0 merged by git
+05:07:41 #128875 run 46333397802.1: 192s  Tphases=pr=0 prquery=0 refs=37 decide=38 lintprep=44 indexed=45 lint=45 orderstart=45 orderclear=45 premerge=45 merged=190 end=192exit 0 merged by git
+05:07:41 #128897 run 46333628072.1: 180s  Tphases=pr=0 prquery=2 refs=6 decide=8 lintprep=24 indexed=26 lint=26 orderstart=26 orderunknown=30 premerge=30 merged=178 end=180exit 0 merged by git
+05:07:42 #128884 run 46333413204.1: 183s  Tphases=pr=0 prquery=1 refs=10 decide=11 lintprep=28 indexed=29 lint=30 orderstart=30 orderclear=30 premerge=30 merged=180 end=183exit 0 merged by git
+05:07:42 #128855 run b128855-b87b6a422bf0.3: 207s  Tphases=pr=0 prquery=0 refs=4 decide=4 lintprep=10 indexed=10 lint=10 orderstart=10 orderclear=10 premerge=10 merged=205 end=207exit 0 merged by git
+05:07:42 #128878 run 46333399896.1: 188s  Tphases=pr=0 prquery=1 refs=20 decide=21 lintprep=33 indexed=35 lint=35 orderstart=35 orderclear=36 premerge=36 merged=186 end=188exit 0 merged by git
+05:07:42 #128858 run 46333520230.1: 207s  Tphases=pr=0 prquery=0 refs=4 decide=5 lintprep=8 indexed=9 lint=9 orderstart=9 orderclear=9 premerge=9 merged=204 end=206exit 0 merged by git
+05:07:42 #128885 run b128885-1e14b813d4a6.3: 184s  Tphases=pr=0 prquery=0 refs=10 decide=12 lintprep=19 indexed=21 lint=21 orderstart=21 orderunknown=29 premerge=29 merged=181 end=184exit 0 merged by git
+05:07:42 #128863 run 46333561360.1: 207s  Tphases=pr=0 prquery=1 refs=5 decide=5 lintprep=10 indexed=10 lint=10 orderstart=10 orderclear=10 premerge=10 merged=204 end=207exit 0 merged by git
+05:07:42 #128877 run 46333398223.1: 191s  Tphases=pr=0 prquery=1 refs=26 decide=27 lintprep=50 indexed=50 lint=50 orderstart=50 orderclear=50 premerge=50 merged=189 end=191exit 0 merged by git
+05:07:42 #128894 run 46333444226.1: 183s  Tphases=pr=0 prquery=0 refs=6 decide=7 lintprep=24 indexed=26 lint=27 orderstart=27 orderunknown=30 premerge=30 merged=179 end=181exit 0 merged by git
+05:07:42 #128910 run 46333655663.1: 142s  Tphases=pr=0 prquery=1 refs=6 decide=6 lintprep=11 indexed=11 lint=11 orderstart=11 orderclear=11 premerge=11 merged=140 end=142exit 0 merged by git
+05:07:42 #128864 run 46736390515.1: 193s  Tphases=pr=0 prquery=0 refs=22 decide=23 lintprep=32 indexed=34 lint=34 orderstart=34 orderclear=35 premerge=35 merged=190 end=193exit 0 merged by git
+05:07:43 #128922 run 46333900329.1: 174s  Tphases=pr=0 prquery=1 refs=5 decide=6 lintprep=13 indexed=15 lint=15 orderstart=16 orderunknown=27 premerge=28 merged=171 end=174exit 0 merged by git
+05:07:43 #128860 run 46333543268.1: 207s  Tphases=pr=0 prquery=0 refs=2 decide=2 lintprep=6 indexed=6 lint=6 orderstart=6 orderclear=6 premerge=6 merged=205 end=207exit 0 merged by git
+05:07:43 #128899 run 46333623841.1: 181s  Tphases=pr=0 prquery=2 refs=10 decide=11 lintprep=18 indexed=21 lint=21 orderstart=21 orderunknown=35 premerge=35 merged=178 end=181exit 0 merged by git
+05:07:43 #128913 run 46333489410.1: 177s  Tphases=pr=0 prquery=1 refs=14 decide=16 lintprep=23 indexed=24 lint=25 orderstart=25 orderunknown=31 premerge=31 merged=174 end=177exit 0 merged by git
+05:07:43 #128898 run 46333645322.1: 182s  Tphases=pr=0 prquery=2 refs=35 decide=35 lintprep=39 indexed=39 lint=39 orderstart=39 orderclear=39 premerge=39 merged=178 end=181exit 0 merged by git
+05:07:43 #128928 run 46333545846.1: 143s  Tphases=pr=0 prquery=1 refs=2 decide=2 lintprep=5 indexed=5 lint=5 orderstart=5 orderunknown=6 premerge=6 merged=140 end=142exit 0 merged by git
+05:07:43 #128891 run 46333556326.1: 184s  Tphases=pr=0 prquery=1 refs=4 decide=5 lintprep=13 indexed=14 lint=14 orderstart=14 orderunknown=31 premerge=31 merged=180 end=183exit 0 merged by git
+05:07:43 #128916 run 46333493887.1: 177s  Tphases=pr=0 prquery=2 refs=15 decide=16 lintprep=25 indexed=25 lint=26 orderstart=26 orderunknown=31 premerge=31 merged=174 end=177exit 0 merged by git
+05:07:43 #128923 run 46333505689.1: 144s  Tphases=pr=0 prquery=1 refs=4 decide=4 lintprep=7 indexed=8 lint=8 orderstart=8 orderclear=8 premerge=8 merged=140 end=144exit 0 merged by git
+05:07:43 #128907 run 46333858385.1: 180s  Tphases=pr=1 prquery=2 refs=7 decide=8 lintprep=15 indexed=16 lint=17 orderstart=17 orderunknown=34 premerge=34 merged=177 end=180exit 0 merged by git
+05:07:43 #128917 run 46333497349.1: 176s  Tphases=pr=0 prquery=1 refs=5 decide=6 lintprep=12 indexed=14 lint=14 orderstart=14 orderunknown=29 premerge=30 merged=173 end=176exit 0 merged by git
+05:07:43 #128926 run 46333709472.1: 143s  Tphases=pr=0 prquery=0 refs=2 decide=3 lintprep=7 indexed=7 lint=7 orderstart=7 orderclear=7 premerge=7 merged=140 end=143exit 0 merged by git
+05:07:44 #128920 run 46333503741.1: 176s  Tphases=pr=0 prquery=1 refs=8 decide=9 lintprep=18 indexed=19 lint=20 orderstart=20 orderunknown=29 premerge=29 merged=172 end=175exit 0 merged by git
+05:07:44 #128876 run 46333394534.1: 194s  Tphases=pr=0 prquery=0 refs=33 decide=34 lintprep=42 indexed=43 lint=43 orderstart=43 orderclear=43 premerge=43 merged=191 end=194exit 0 merged by git
+05:07:44 #128887 run 46363811521.1: 185s  Tphases=pr=0 prquery=1 refs=7 decide=8 lintprep=16 indexed=17 lint=18 orderstart=18 orderunknown=28 premerge=28 merged=182 end=185exit 0 merged by git
+05:07:44 #128882 run 46333408918.1: 185s  Tphases=pr=0 prquery=1 refs=5 decide=5 lintprep=13 indexed=14 lint=14 orderstart=14 orderunknown=28 premerge=28 merged=182 end=185exit 0 merged by git
+05:07:44 #128912 run 46333670140.1: 179s  Tphases=pr=0 prquery=1 refs=6 decide=7 lintprep=15 indexed=17 lint=17 orderstart=17 orderunknown=32 premerge=32 merged=176 end=179exit 0 merged by git
+05:07:44 #128892 run 46333607638.1: 184s  Tphases=pr=0 prquery=1 refs=10 decide=11 lintprep=19 indexed=22 lint=23 orderstart=23 orderunknown=31 premerge=31 merged=180 end=184exit 0 merged by git
+05:07:44 #128896 run 46333449834.1: 184s  Tphases=pr=0 prquery=1 refs=22 decide=23 lintprep=31 indexed=32 lint=32 orderstart=32 orderclear=32 premerge=32 merged=180 end=184exit 0 merged by git
+05:07:45 #128873 run 46333386765.1: 196s  Tphases=pr=0 prquery=0 refs=26 decide=27 lintprep=36 indexed=37 lint=38 orderstart=38 orderclear=38 premerge=38 merged=192 end=195exit 0 merged by git
+05:07:45 #128927 run 46333540156.1: 145s  Tphases=pr=0 prquery=0 refs=6 decide=6 lintprep=8 indexed=8 lint=8 orderstart=8 orderclear=8 premerge=8 merged=141 end=145exit 0 merged by git
+05:07:46 #128879 run 46333401580.1: 188s  Tphases=pr=0 prquery=1 refs=9 decide=14 lintprep=23 indexed=27 lint=28 orderstart=28 orderunknown=29 premerge=29 merged=183 end=188exit 0 merged by git
+05:07:46 #128895 run 46333451274.1: 185s  Tphases=pr=0 prquery=1 refs=7 decide=12 lintprep=19 indexed=24 lint=24 orderstart=24 orderunknown=30 premerge=30 merged=179 end=185exit 0 merged by git
+05:07:52 #128862 run b128862-5a93d16afb54.3: 219s  Tphases=pr=0 prquery=1 refs=4 decide=5 lintprep=9 indexed=10 lint=10 orderstart=10 orderclear=10 premerge=10 end=219exit 0 already on main
+05:07:52 #128880 run 46333404297.1: 194s  Tphases=pr=0 prquery=1 refs=5 decide=6 lintprep=15 indexed=16 lint=16 orderstart=16 orderunknown=28 premerge=28 end=194exit 0 
+05:07:52 #128888 run 46333413533.1: 194s  Tphases=pr=0 prquery=1 refs=28 decide=31 lintprep=35 indexed=36 lint=36 orderstart=36 orderclear=36 premerge=36 end=194exit 0 already on main
+05:07:52 #128925 run 46333512538.1: 154s  Tphases=pr=0 prquery=1 refs=4 decide=4 lintprep=6 indexed=7 lint=7 orderstart=7 orderclear=7 premerge=7 end=154exit 0 
+05:07:52 #128904 run 46333461826.1: 190s  Tphases=pr=0 prquery=1 refs=13 decide=14 lintprep=25 indexed=27 lint=27 orderstart=27 orderunknown=34 premerge=34 end=190exit 0 
+05:07:52 #128861 run 46333354605.1: 218s  Tphases=pr=0 prquery=0 refs=4 decide=4 lintprep=10 indexed=10 lint=11 orderstart=11 orderclear=11 premerge=11 end=218exit 0 already on main
+05:07:52 #128865 run 46333373360.1: 204s  Tphases=pr=0 prquery=0 refs=8 decide=8 lintprep=13 indexed=15 lint=15 orderstart=15 orderunknown=23 premerge=23 end=204exit 0 already on main
+05:07:52 #128932 run 46333674084.1: 153s  Tphases=pr=0 prquery=1 refs=3 decide=3 lintprep=6 indexed=7 lint=7 orderstart=7 orderclear=7 premerge=7 end=153exit 0 already on main
+05:07:52 #128919 run 46333497782.1: 185s  Tphases=pr=0 prquery=1 refs=17 decide=17 lintprep=24 indexed=25 lint=25 orderstart=25 orderunknown=29 premerge=29 end=185exit 0 already on main
+05:07:52 #128893 run 46333553350.1: 193s  Tphases=pr=0 prquery=1 refs=6 decide=8 lintprep=23 indexed=26 lint=27 orderstart=27 orderunknown=31 premerge=31 end=193exit 0 already on main
+05:07:55 #128935 row b128935-7b325473cab2.3: batch verdict of 2026-12-01T20:54:39Z (run 46726977043) cannot be reloaded on this runner, left to the census for a new check
+05:07:57 #128945 row b128945-01e21b67fb66.3: batch verdict of 2026-12-01T17:19:12Z (run 46695427479) cannot be reloaded on this runner, left to the census for a new check
+05:07:58 #128952 row b128952-c54a0bf59b66.3: batch verdict of 2026-12-01T18:43:13Z (run 46709929469) cannot be reloaded on this runner, left to the census for a new check
+05:07:58 #128934 run 46333545603.1: 1s  Tphases=pr=0 prfallback=0 end=1exit 0 
+05:07:58 #128935 run 46333747093.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 skip: stale
+05:07:58 #128954 row b128954-0488c7557f4c.3: batch verdict of 2026-12-01T13:34:50Z (run 46643354516) cannot be reloaded on this runner, left to the census for a new check
+05:07:58 #128935 run 46715413230.1: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 skip: stale
+05:08:00 #128944 run 46333741519.1: 2s  Tphases=pr=0 prfallback=1 end=1exit 0 
+05:08:06 #128976 row b128976-b592f836044c.3: batch verdict of 2026-12-01T18:46:11Z (run 46709929469) cannot be reloaded on this runner, left to the census for a new check
+05:08:07 #128977 row b128977-16a92aae540c.3: batch verdict of 2026-12-01T22:15:54Z (run 46753402770) cannot be reloaded on this runner, left to the census for a new check
+05:08:07 #128972 run b128972-3d6fc5f4a941.3: 2s  Tphases=pr=0 end=2exit 0 
+05:08:09 #179695 run 46814630646.1: 12s  Tphases=pr=0 refs=9 decide=10 lint=10 end=11exit 0 
+05:08:17 #128972 run 46333790504.1: 10s  Tphases=pr=0 prfallback=1 end=10exit 0 
+05:08:51 #128991 run b128991-78a82be08e17.3: 11s  Tphases=pr=0 refs=8 decide=9 lint=9 end=11exit 0 
